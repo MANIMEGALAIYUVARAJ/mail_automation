@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+
+# Secrets
+.env
+token.json
+token.pickle
+credentials.json
+
+# Editor settings
+.vscode/
